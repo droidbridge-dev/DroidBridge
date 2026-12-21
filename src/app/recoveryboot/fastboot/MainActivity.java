@@ -131,8 +131,8 @@ public class MainActivity extends Activity {
         EN_MAP.put("全部無効化する", "Disable all");
         EN_MAP.put("全部無効化の確認", "Confirm disable all");
         EN_MAP.put("分割APKの書き込みに失敗: ", "Failed to write split APK: ");
-        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v1.12：同梱アプリなし（インストールはフル版で）", "Control another Android over USB (OTG)\nLite v1.12: no bundled apps (use the full version to install)");
-        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版（v1.12）", "Control another Android over USB (OTG) (v1.12)");
+        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v1.13：同梱アプリなし（インストールはフル版で）", "Control another Android over USB (OTG)\nLite v1.13: no bundled apps (use the full version to install)");
+        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版（v1.13）", "Control another Android over USB (OTG) (v1.13)");
         EN_MAP.put("削除済み（復元可）", "Removed (restorable)");
         EN_MAP.put("同梱", "Bundled");
         EN_MAP.put("同梱アプリ", "Bundled apps");
@@ -312,7 +312,7 @@ public class MainActivity extends Activity {
         root.addView(title);
 
         TextView sub = new TextView(this);
-        sub.setText(hasBundled ? L("別のAndroidをUSB(OTG)でつないで操作する版（v1.12）") : L("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v1.12：同梱アプリなし（インストールはフル版で）"));
+        sub.setText(hasBundled ? L("別のAndroidをUSB(OTG)でつないで操作する版（v1.13）") : L("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v1.13：同梱アプリなし（インストールはフル版で）"));
         sub.setTextSize(14); sub.setTextColor(Color.DKGRAY);
         root.addView(sub);
 
@@ -474,8 +474,13 @@ public class MainActivity extends Activity {
             UsbDevice d = client.findAdbDevice();
             if (d == null) return L("相手が見つかりません。USBケーブルで接続されているか、相手のUSBデバッグがONか確認してください。");
             if (!client.hasPermission(d)) {
+                UsbPermReceiver.callback = new Runnable() { @Override public void run() {
+                    setStatus(L("USBの許可が下りました。もう一度ボタンを押すと接続します。"));
+                } };
+                Intent permIntent = new Intent(ACTION_USB_PERMISSION);
+                permIntent.setClassName(getPackageName(), "app.recoveryboot.fastboot.UsbPermReceiver");
                 PendingIntent pi = PendingIntent.getBroadcast(MainActivity.this, 0,
-                    new Intent(ACTION_USB_PERMISSION), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_MUTABLE);
+                    permIntent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_MUTABLE);
                 client.requestPermission(d, pi);
                 return L("このアプリにUSBアクセスを許可してください。許可後、もう一度ボタンを押してください。");
             }
