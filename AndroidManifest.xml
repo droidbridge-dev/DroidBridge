@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="app.droidbridge"
-    android:versionCode="13"
-    android:versionName="1.12">
+    android:versionCode="14"
+    android:versionName="1.13">
     <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34" />
     <uses-feature android:name="android.hardware.usb.host" android:required="false" />
     <application
@@ -22,5 +22,6 @@
             <meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
                 android:resource="@xml/device_filter" />
         </activity>
+        <receiver android:name="app.recoveryboot.fastboot.UsbPermReceiver" android:exported="false" />
     </application>
 </manifest>
