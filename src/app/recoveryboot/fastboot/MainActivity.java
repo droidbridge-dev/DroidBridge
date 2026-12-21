@@ -131,8 +131,8 @@ public class MainActivity extends Activity {
         EN_MAP.put("全部無効化する", "Disable all");
         EN_MAP.put("全部無効化の確認", "Confirm disable all");
         EN_MAP.put("分割APKの書き込みに失敗: ", "Failed to write split APK: ");
-        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v1.13：同梱アプリなし（インストールはフル版で）", "Control another Android over USB (OTG)\nLite v1.13: no bundled apps (use the full version to install)");
-        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版（v1.13）", "Control another Android over USB (OTG) (v1.13)");
+        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v0.1：同梱アプリなし（インストールはフル版で）", "Control another Android over USB (OTG)\nLite v0.1: no bundled apps (use the full version to install)");
+        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版（v0.1）", "Control another Android over USB (OTG) (v0.1)");
         EN_MAP.put("削除済み（復元可）", "Removed (restorable)");
         EN_MAP.put("同梱", "Bundled");
         EN_MAP.put("同梱アプリ", "Bundled apps");
@@ -312,7 +312,7 @@ public class MainActivity extends Activity {
         root.addView(title);
 
         TextView sub = new TextView(this);
-        sub.setText(hasBundled ? L("別のAndroidをUSB(OTG)でつないで操作する版（v1.13）") : L("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v1.13：同梱アプリなし（インストールはフル版で）"));
+        sub.setText(hasBundled ? L("別のAndroidをUSB(OTG)でつないで操作する版（v0.1）") : L("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v0.1：同梱アプリなし（インストールはフル版で）"));
         sub.setTextSize(14); sub.setTextColor(Color.DKGRAY);
         root.addView(sub);
 
