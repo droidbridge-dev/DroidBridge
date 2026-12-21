@@ -51,7 +51,7 @@ GitHub Releasesから `DroidBridge_v1.13.apk` をダウンロードしてイン�
 Download `DroidBridge_v1.13.apk` from GitHub Releases and install it.
 
 - サイズ / Size: 66,054,350 bytes
-- SHA-256: `76b49bbeff9663e5c3d1604e479587601d326cfcbfbe95df11b107661f2b9d2b`
+- SHA-256: `ee436b75c15a0356d89d6db5558ecf4e68a1c6f5219622360d99812b7244f719`
 - 署名証明書 SHA-256 / Signing certificate SHA-256: `b0b8fce125d6d17bbe75a57d860a12e4d1d6a97889591848b7812822e218e948`
 
 初回インストール時にGoogle Playプロテクトのスキャン確認が表示されることがあります（Playストア外の新しいアプリでは一般的な表示です）。「スキャン」を選んで問題がなければ、そのままインストールできます。Playプロテクトを無効化する必要はありません。
