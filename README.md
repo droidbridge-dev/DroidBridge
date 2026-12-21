@@ -46,12 +46,12 @@ Note: Galaxy devices have no standard Fastboot screen, so "Reboot to Fastboot" o
 
 ## インストールについて / Installation
 
-GitHub Releasesから `DroidBridge_v1.13.apk` をダウンロードしてインストールしてください。
+GitHub Releasesから `DroidBridge_v0.1.apk` をダウンロードしてインストールしてください。
 
-Download `DroidBridge_v1.13.apk` from GitHub Releases and install it.
+Download `DroidBridge_v0.1.apk` from GitHub Releases and install it.
 
 - サイズ / Size: 66,054,350 bytes
-- SHA-256: `ee436b75c15a0356d89d6db5558ecf4e68a1c6f5219622360d99812b7244f719`
+- SHA-256: `86b9930d5129331d259e15a3459100f01c89274066da21bf89bde0f98355796f`
 - 署名証明書 SHA-256 / Signing certificate SHA-256: `b0b8fce125d6d17bbe75a57d860a12e4d1d6a97889591848b7812822e218e948`
 
 初回インストール時にGoogle Playプロテクトのスキャン確認が表示されることがあります（Playストア外の新しいアプリでは一般的な表示です）。「スキャン」を選んで問題がなければ、そのままインストールできます。Playプロテクトを無効化する必要はありません。
