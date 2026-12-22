@@ -61,7 +61,7 @@ public class MainActivity extends Activity {
         EN_MAP.put("\nシステムアプリをこのユーザーから削除します。アプリ自体は残るので、このアプリの「復元」で戻せますが、相手の動作に影響する恐れがあります。", "\nThis removes the system app for this user. The app itself remains and can be restored with Restore in this app, but it may affect how the other device works.");
         EN_MAP.put("\nプライベートDNSを変更", "\nChange private DNS");
         EN_MAP.put("\nユーザーアプリ", "\nUser apps");
-        EN_MAP.put("\n使い方：\n1. 相手のAndroidで開発者向けオプション→「USBデバッグ」をON\n2. このスマホと相手をUSBケーブル（OTG）で接続\n3. このアプリのUSBアクセス許可と、相手画面に出る「USBデバッグを許可しますか？」の両方を許可\n4. ボタンを押して操作します。再起動系は押すとすぐに実行されます\n\n注意：相手がGalaxyの場合は一般的なFastboot画面がなく、「ファストブート画面で起動」はSamsungのダウンロードモード画面になります。相手を再起動するとUSB接続は切れるので、次に操作するときは再接続してください。", "\nHow to use:\n1. On the other Android, turn ON Developer options -> USB debugging\n2. Connect this phone and the other device with a USB (OTG) cable\n3. Allow both this app's USB access and the 'Allow USB debugging?' prompt on the other device\n4. Then just press buttons. Reboot buttons act immediately.\n\nNote: Galaxy devices have no standard Fastboot screen, so 'Reboot to Fastboot' opens Samsung Download Mode instead. Rebooting the other device drops the USB connection; reconnect before the next operation.");
+        EN_MAP.put("\n使い方：\n1. 相手のAndroidで開発者向けオプション→「USBデバッグ」をON\n2. このスマホと相手をUSBケーブル（OTG）で接続\n3. このアプリのUSBアクセス許可と、相手画面に出る「USBデバッグを許可しますか？」の両方を許可\n4. ボタンを押して操作します。再起動系は押すとすぐに実行されます\n\n注意：相手がGalaxyの場合は一般的なFastboot画面がなく、「ファストブート画面で起動」はSamsungのダウンロードモード画面になります。相手を再起動するとUSB接続は切れるので、次に操作するときは再接続してください。\n\n対応バージョン：操作する側はAndroid 4.1以降（USBホスト対応機種）。同梱アプリは相手側にAurora StoreがAndroid 6以降、Fossify系がAndroid 8以降必要で、相手がそれより古い場合はそのアプリだけ飛ばします。", "\nHow to use:\n1. On the other Android, turn ON Developer options -> USB debugging\n2. Connect this phone and the other device with a USB (OTG) cable\n3. Allow both this app's USB access and the 'Allow USB debugging?' prompt on the other device\n4. Then just press buttons. Reboot buttons act immediately.\n\nNote: Galaxy devices have no standard Fastboot screen, so 'Reboot to Fastboot' opens Samsung Download Mode instead. Rebooting the other device drops the USB connection; reconnect before the next operation.\n\nSupported versions: the host needs Android 4.1+ with USB host support. Bundled apps need Android 6+ (Aurora Store) or Android 8+ (Fossify) on the other device; older targets skip just those apps.");
         EN_MAP.put("\n同梱アプリ", "\nBundled apps");
         EN_MAP.put("\n同梱アプリについて：\n同梱アプリはすべて無改変のオープンソースで、GNU GPLv3で配布されています。ライセンス全文: https://www.gnu.org/licenses/gpl-3.0.html\n・Aurora Store 4.8.6 (GPL-3.0-or-later) ソース: https://gitlab.com/AuroraOSS/AuroraStore\n・Fossify系9アプリ (GPL-3.0-only) ソース: https://github.com/FossifyOrg\n　Gallery 1.14.3 / File Manager 1.6.5 / Voice Recorder 1.7.5 / Messages 1.10.3 / Notes 1.7.0 / Clock 1.6.0 / Contacts 1.6.0 / Calculator 1.4.0 / Phone 1.11.1\n各アプリの著作権はそれぞれの開発者に帰属します。本アプリは各プロジェクトの公式配布物ではありません。", "\nAbout the bundled apps:\nAll bundled apps are unmodified open-source software distributed under the GNU GPLv3. Full license: https://www.gnu.org/licenses/gpl-3.0.html\n- Aurora Store 4.8.6 (GPL-3.0-or-later) Source: https://gitlab.com/AuroraOSS/AuroraStore\n- 9 Fossify apps (GPL-3.0-only) Source: https://github.com/FossifyOrg\n  Gallery 1.14.3 / File Manager 1.6.5 / Voice Recorder 1.7.5 / Messages 1.10.3 / Notes 1.7.0 / Clock 1.6.0 / Contacts 1.6.0 / Calculator 1.4.0 / Phone 1.11.1\nCopyright of each app belongs to its developers. This app is not an official release of those projects.");
         EN_MAP.put("\n失敗：", "\nFailed: ");
@@ -131,8 +131,8 @@ public class MainActivity extends Activity {
         EN_MAP.put("全部無効化する", "Disable all");
         EN_MAP.put("全部無効化の確認", "Confirm disable all");
         EN_MAP.put("分割APKの書き込みに失敗: ", "Failed to write split APK: ");
-        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v0.1：同梱アプリなし（インストールはフル版で）", "Control another Android over USB (OTG)\nLite v0.1: no bundled apps (use the full version to install)");
-        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版（v0.1）", "Control another Android over USB (OTG) (v0.1)");
+        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v0.2：同梱アプリなし（インストールはフル版で）", "Control another Android over USB (OTG)\nLite v0.2: no bundled apps (use the full version to install)");
+        EN_MAP.put("別のAndroidをUSB(OTG)でつないで操作する版（v0.2）", "Control another Android over USB (OTG) (v0.2)");
         EN_MAP.put("削除済み（復元可）", "Removed (restorable)");
         EN_MAP.put("同梱", "Bundled");
         EN_MAP.put("同梱アプリ", "Bundled apps");
@@ -214,6 +214,8 @@ public class MainActivity extends Activity {
         EN_MAP.put("：相手へ送信中…", ": sending to the other device...");
         EN_MAP.put("：送信中 ", ": sending ");
         EN_MAP.put("🔍 アプリを検索（名前・パッケージ名）", "🔍 Search apps (name / package)");
+        EN_MAP.put("相手のAndroidが古いため入れられません（要Android ", "The other device's Android is too old for this app (needs Android ");
+        EN_MAP.put("以降）", "+)");
     }
     static {
         EN_MAP.put("Gboard（Googleキーボード）", "Gboard (Google Keyboard)");
@@ -259,18 +261,18 @@ public class MainActivity extends Activity {
         "com.google.android.tts"
     };
 
-    // 相手へインストールできる同梱アプリ {packageName, assetFile, label}
+    // 相手へインストールできる同梱アプリ {packageName, assetFile, label, minSdk}
     private static final String[][] BUNDLED = {
-        {"com.aurora.store", "aurora.apk", "Aurora Store"},
-        {"org.fossify.gallery", "gallery.apk", "Fossify ギャラリー"},
-        {"org.fossify.filemanager", "filemanager.apk", "Fossify ファイル"},
-        {"org.fossify.voicerecorder", "voicerecorder.apk", "Fossify ボイスレコーダー"},
-        {"org.fossify.messages", "messages.apk", "Fossify メッセージ"},
-        {"org.fossify.notes", "notes.apk", "Fossify メモ"},
-        {"org.fossify.clock", "clock.apk", "Fossify 時計"},
-        {"org.fossify.contacts", "contacts.apk", "Fossify 連絡先"},
-        {"org.fossify.math", "calculator.apk", "Fossify 電卓"},
-        {"org.fossify.phone", "phone.apk", "Fossify 電話"}
+        {"com.aurora.store", "aurora.apk", "Aurora Store", "23"},
+        {"org.fossify.gallery", "gallery.apk", "Fossify ギャラリー", "26"},
+        {"org.fossify.filemanager", "filemanager.apk", "Fossify ファイル", "26"},
+        {"org.fossify.voicerecorder", "voicerecorder.apk", "Fossify ボイスレコーダー", "26"},
+        {"org.fossify.messages", "messages.apk", "Fossify メッセージ", "26"},
+        {"org.fossify.notes", "notes.apk", "Fossify メモ", "26"},
+        {"org.fossify.clock", "clock.apk", "Fossify 時計", "26"},
+        {"org.fossify.contacts", "contacts.apk", "Fossify 連絡先", "26"},
+        {"org.fossify.math", "calculator.apk", "Fossify 電卓", "26"},
+        {"org.fossify.phone", "phone.apk", "Fossify 電話", "26"}
     };
     private TextView targetAppsStatus;
     // 相手のアプリ一覧（同梱・ユーザー・システム全部）と管理UI
@@ -312,7 +314,7 @@ public class MainActivity extends Activity {
         root.addView(title);
 
         TextView sub = new TextView(this);
-        sub.setText(hasBundled ? L("別のAndroidをUSB(OTG)でつないで操作する版（v0.1）") : L("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v0.1：同梱アプリなし（インストールはフル版で）"));
+        sub.setText(hasBundled ? L("別のAndroidをUSB(OTG)でつないで操作する版（v0.2）") : L("別のAndroidをUSB(OTG)でつないで操作する版\n※軽量版 v0.2：同梱アプリなし（インストールはフル版で）"));
         sub.setTextSize(14); sub.setTextColor(Color.DKGRAY);
         root.addView(sub);
 
@@ -403,7 +405,7 @@ public class MainActivity extends Activity {
         root.addView(licNote);
 
         TextView note = new TextView(this);
-        note.setText(L("\n使い方：\n1. 相手のAndroidで開発者向けオプション→「USBデバッグ」をON\n2. このスマホと相手をUSBケーブル（OTG）で接続\n3. このアプリのUSBアクセス許可と、相手画面に出る「USBデバッグを許可しますか？」の両方を許可\n4. ボタンを押して操作します。再起動系は押すとすぐに実行されます\n\n注意：相手がGalaxyの場合は一般的なFastboot画面がなく、「ファストブート画面で起動」はSamsungのダウンロードモード画面になります。相手を再起動するとUSB接続は切れるので、次に操作するときは再接続してください。"));
+        note.setText(L("\n使い方：\n1. 相手のAndroidで開発者向けオプション→「USBデバッグ」をON\n2. このスマホと相手をUSBケーブル（OTG）で接続\n3. このアプリのUSBアクセス許可と、相手画面に出る「USBデバッグを許可しますか？」の両方を許可\n4. ボタンを押して操作します。再起動系は押すとすぐに実行されます\n\n注意：相手がGalaxyの場合は一般的なFastboot画面がなく、「ファストブート画面で起動」はSamsungのダウンロードモード画面になります。相手を再起動するとUSB接続は切れるので、次に操作するときは再接続してください。\n\n対応バージョン：操作する側はAndroid 4.1以降（USBホスト対応機種）。同梱アプリは相手側にAurora StoreがAndroid 6以降、Fossify系がAndroid 8以降必要で、相手がそれより古い場合はそのアプリだけ飛ばします。"));
         note.setTextSize(13); note.setTextColor(Color.DKGRAY);
         root.addView(note);
 
@@ -938,6 +940,14 @@ public class MainActivity extends Activity {
         return dpi <= 120 ? "ldpi" : dpi <= 160 ? "mdpi" : dpi <= 240 ? "hdpi" : dpi <= 320 ? "xhdpi" : dpi <= 480 ? "xxhdpi" : "xxxhdpi";
     }
 
+    private static String androidVersionName(int sdk) {
+        if (sdk >= 26) return "8";
+        if (sdk >= 24) return "7";
+        if (sdk >= 23) return "6";
+        if (sdk >= 21) return "5";
+        return "" + sdk;
+    }
+
     private boolean hasBundledAssets() {
         try {
             String[] names = getAssets().list("");
@@ -957,6 +967,8 @@ public class MainActivity extends Activity {
                 try {
                     String err = ensureConnected();
                     if (err != null) { setStatus(err); return; }
+                    int targetSdk = 0;
+                    try { targetSdk = Integer.parseInt(client.shell("getprop ro.build.version.sdk").trim()); } catch (Exception ignored) { }
                     String abi = client.shell("getprop ro.product.cpu.abi").trim().replace('-', '_');
                     if (abi.length() == 0) abi = "arm64_v8a";
                     String density = densityBucket(client.shell("wm density"));
@@ -968,6 +980,13 @@ public class MainActivity extends Activity {
                         String pkg = c[0], asset = c[1], label = c[2];
                         try {
                             if (targetHas(pkg)) { skipped++; continue; }
+                            int needSdk = c.length > 3 ? Integer.parseInt(c[3]) : 0;
+                            if (targetSdk > 0 && targetSdk < needSdk) {
+                                skipped++;
+                                failed.append(label).append("（").append(L("相手のAndroidが古いため入れられません（要Android "))
+                                    .append(androidVersionName(needSdk)).append(L("以降）")).append("） ");
+                                continue;
+                            }
                             setStatus(label + L("：相手へ送信中…"));
                             if (asset.endsWith(".xapk")) {
                                 // XAPK: 相手の機種に合う分割APKだけ抜き出してセッションインストール

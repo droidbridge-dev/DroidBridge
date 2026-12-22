@@ -175,7 +175,13 @@ public class AdbUsbClient {
     private void writeExact(byte[] data) throws Exception {
         int off = 0;
         while (off < data.length) {
-            int n = conn.bulkTransfer(epOut, data, off, data.length - off, 5000);
+            // bulkTransfer with an offset needs API 18+; copy the tail instead (API 12+ overload).
+            byte[] tail = data;
+            if (off > 0) {
+                tail = new byte[data.length - off];
+                System.arraycopy(data, off, tail, 0, tail.length);
+            }
+            int n = conn.bulkTransfer(epOut, tail, tail.length, 5000);
             if (n < 0) throw new IOException("USB書き込みに失敗しました");
             off += n;
         }
@@ -185,7 +191,10 @@ public class AdbUsbClient {
         byte[] buf = new byte[len];
         int off = 0; int zeroStreak = 0;
         while (off < len) {
-            int n = conn.bulkTransfer(epIn, buf, off, len - off, 30000);
+            // bulkTransfer with an offset needs API 18+; read into a scratch buffer instead.
+            byte[] scratch = new byte[len - off];
+            int n = conn.bulkTransfer(epIn, scratch, scratch.length, 30000);
+            if (n > 0) System.arraycopy(scratch, 0, buf, off, n);
             if (n < 0) throw new IOException("USB読み取りに失敗しました（相手が切断したか、応答がありません）");
             if (n == 0) { if (++zeroStreak > 10) throw new IOException("USB読み取りが進みません"); continue; }
             zeroStreak = 0;
