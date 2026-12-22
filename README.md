@@ -39,19 +39,21 @@ Note: Galaxy devices have no standard Fastboot screen, so "Reboot to Fastboot" o
 
 ## 動作環境 / Requirements
 
-- 操作する側：Android 7.0（API 24）以上、USBホスト（OTG）対応
-  Host device: Android 7.0 (API 24)+ with USB host (OTG) support
-- 操作される側：USBデバッグが使えるAndroid
-  Target device: any Android with USB debugging
+- 操作する側：Android 4.1（API 16）以上、USBホスト（OTG）対応
+  Host device: Android 4.1 (API 16)+ with USB host (OTG) support
+- 操作される側：USBデバッグが使えるAndroid（プライベートDNS変更はAndroid 9以上）
+  Target device: any Android with USB debugging (private DNS change needs Android 9+)
+- 同梱アプリのインストール先：Aurora StoreはAndroid 6以上、Fossify系はAndroid 8以上。相手がそれより古い場合は、そのアプリだけ飛ばして理由を表示します
+  Bundled apps need Android 6+ (Aurora Store) or Android 8+ (Fossify) on the target; older targets skip just those apps, with the reason shown
 
 ## インストールについて / Installation
 
-GitHub Releasesから `DroidBridge_v0.1.apk` をダウンロードしてインストールしてください。
+GitHub Releasesから `DroidBridge_v0.2.apk` をダウンロードしてインストールしてください。
 
-Download `DroidBridge_v0.1.apk` from GitHub Releases and install it.
+Download `DroidBridge_v0.2.apk` from GitHub Releases and install it.
 
-- サイズ / Size: 66,054,350 bytes
-- SHA-256: `86b9930d5129331d259e15a3459100f01c89274066da21bf89bde0f98355796f`
+- サイズ / Size: 66,058,446 bytes
+- SHA-256: `1231ae51f8d0dbf5c1215170af58b3eba09299b67b618c4d65e2c92b229cfff2`
 - 署名証明書 SHA-256 / Signing certificate SHA-256: `b0b8fce125d6d17bbe75a57d860a12e4d1d6a97889591848b7812822e218e948`
 
 初回インストール時にGoogle Playプロテクトのスキャン確認が表示されることがあります（Playストア外の新しいアプリでは一般的な表示です）。「スキャン」を選んで問題がなければ、そのままインストールできます。Playプロテクトを無効化する必要はありません。
