@@ -39,12 +39,12 @@ Note: Galaxy devices have no standard Fastboot screen, so "Reboot to Fastboot" o
 
 ## 動作環境 / Requirements
 
-- 操作する側：Android 4.1（API 16）以上、USBホスト（OTG）対応
-  Host device: Android 4.1 (API 16)+ with USB host (OTG) support
-- 操作される側：USBデバッグが使えるAndroid（プライベートDNS変更はAndroid 9以上）
-  Target device: any Android with USB debugging (private DNS change needs Android 9+)
-- 同梱アプリのインストール先：Aurora StoreはAndroid 6以上、Fossify系はAndroid 8以上。相手がそれより古い場合は、そのアプリだけ飛ばして理由を表示します
-  Bundled apps need Android 6+ (Aurora Store) or Android 8+ (Fossify) on the target; older targets skip just those apps, with the reason shown
+- 操作する側：Android 4.1〜最新（API 16〜）、USBホスト（OTG）対応
+  Host device: Android 4.1-latest (API 16+) with USB host (OTG) support
+- 操作される側：USBデバッグが使えるAndroid（〜最新。プライベートDNS変更はAndroid 9〜最新）
+  Target device: any Android with USB debugging, up to the latest (private DNS change: Android 9-latest)
+- 同梱アプリのインストール先：Aurora StoreはAndroid 6〜最新、Fossify系はAndroid 8〜最新。相手がそれより古い場合は、そのアプリだけ飛ばして理由を表示します
+  Bundled apps on the target: Aurora Store Android 6-latest, Fossify apps Android 8-latest; older targets skip just those apps, with the reason shown
 
 ## インストールについて / Installation
 
